@@ -47,7 +47,10 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | 076.moe                                                             | 🇯🇵   | 🔒           |
 | 🔴     | 07f.de                                                              | 🇳🇱   |              |
 | 🔴     | 0day.best                                                           | 🇨🇦   |              |
+| 🟢     | 0day.im                                                             | 🇩🇪   | ✅           |
+| 🟢     | 0day.la                                                             | 🇩🇪   | ✅           |
 | ❌     | ~~0nj4bs3c.at~~                                                     | ❓   |              |
+| 🟢     | 0nl1ne.at                                                           | 🇩🇪   | ✅           |
 | ❌     | ~~0nl1ne.cc~~                                                       | ❓   |              |
 | 🔴     | 0x0.st                                                              | 🇩🇪   |              |
 | 🟡     | 0x4a42.net                                                          | 🇩🇪   |              |
@@ -147,6 +150,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | annih.de                                                            | 🇩🇪   |              |
 | 🟢     | anon.jabberfr.org                                                   | 🇫🇷   | 🔒           |
 | 🔴     | anoncloud.link                                                      | 🇨🇦   |              |
+| 🟢     | anonym.im                                                           | 🇩🇪   | ✅           |
 | 🟢     | anonymitaet-im-inter.net                                            | 🇩🇪   | 🔒           |
 | 🟢     | anoxinon.me                                                         | 🇩🇪   | ✅           |
 | ❌     | ~~anrc.mooo.com~~                                                   | ❓   |              |
@@ -265,6 +269,8 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~borked.science~~                                                  | ❓   |              |
 | ⏳     | boudoir.name                                                        | 🇫🇷   |              |
 | 🟡     | braves.com                                                          | 🇺🇸   |              |
+| 🟢     | breach.im                                                           | 🇩🇪   | ✅           |
+| 🟢     | breached.im                                                         | 🇩🇪   | ✅           |
 | 🔴     | breakvolt.com                                                       | 🇺🇸   |              |
 | 🟢     | brie.tech                                                           | 🇨🇦   | ✅           |
 | 🟡     | brunofontes.net                                                     | 🇩🇪   |              |
@@ -281,6 +287,8 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | c-schmidt.eu                                                        | 🇩🇪   | 🔒           |
 | 🟢     | c0nnect.de                                                          | 🇩🇪   | ✅           |
 | 🔴     | c3.whatsapp.net                                                     | 🇨🇦   |              |
+| 🟢     | c99x.cc                                                             | 🇩🇪   | ✅           |
+| 🟢     | c99x.io                                                             | 🇩🇪   | ✅           |
 | 🟢     | ca.libraryh3lp.com                                                  | 🇨🇦   | ✅           |
 | 🟢     | caliban.org                                                         | 🇩🇪   | 🔒           |
 | 🟢     | camelia.dev                                                         | 🇫🇮   | 🔒           |
@@ -636,6 +644,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | dulo.rocks                                                          | 🇷🇺   | 🔒           |
 | ❌     | ~~duochat.eu~~                                                      | ❓   |              |
 | 🟡     | durare.org                                                          | 🇫🇮   | 🌐           |
+| 🟢     | dw.live                                                             | 🇳🇱   | ✅           |
 | 🟢     | dwservice.net                                                       | 🇩🇪   | 🔒           |
 | 🟢     | dylex.net                                                           | 🇺🇸   | 🔒           |
 | ❌     | ~~dysfin.is~~                                                       | ❓   |              |
@@ -1041,6 +1050,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | jab01.workhost.de                                                   | 🇩🇪   | 🔒           |
 | 🟢     | jabb.im                                                             | 🇨🇿   | ✅           |
 | 🟢     | jabb.li                                                             | 🇨🇭   | ✅           |
+| 🟢     | jabb.uk                                                             | 🇳🇱   | ✅           |
 | 🟢     | jabb3r.de                                                           | 🇩🇪   | ✅           |
 | 🟢     | jabb3r.org                                                          | 🇩🇪   | ✅           |
 | 🟢     | jabbe.ru                                                            | 🇷🇺   | ✅           |
@@ -1124,6 +1134,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | jabber.gathered-geeks.org                                           | 🇩🇪   | 🔒           |
 | 🟢     | jabber.gda.pl                                                       | 🇵🇱   | ✅           |
 | ❌     | ~~jabber.gfz-potsdam.de~~                                           | ❓   |              |
+| 🟢     | jabber.gg                                                           | 🇸🇪   | ✅           |
 | 🟢     | jabber.gnupg.org                                                    | 🇩🇪   | 🔒           |
 | 🟢     | jabber.gridcorner.net                                               | 🇩🇪   | 🔒           |
 | 🟢     | jabber.grosbein.net                                                 | 🇩🇪   | 🔒           |
@@ -1141,6 +1152,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | jabber.in-berlin.de                                                 | 🇩🇪   | ✅           |
 | 🟢     | jabber.int.uplex.de                                                 | 🇩🇪   | 🔒           |
 | ❌     | ~~jabber.ipredator.se~~                                             | ❓   |              |
+| 🟢     | jabber.ir                                                           | 🇸🇪   | ✅           |
 | 🟢     | jabber.itm.osaka                                                    | 🇯🇵   | ✅           |
 | 🔴     | jabber.jfengels.de                                                  | 🇩🇪   |              |
 | 🟢     | jabber.justchat.de                                                  | 🇩🇪   | 🔒           |
@@ -1150,10 +1162,12 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | jabber.klar.de                                                      | 🇩🇪   | 🔒           |
 | 🟢     | jabber.klemmbroetchen.de                                            | 🇩🇪   | ✅           |
 | ❌     | ~~jabber.l.autistici.org~~                                          | ❓   |              |
+| 🟢     | jabber.la                                                           | 🇸🇪   | ✅           |
 | 🔴     | jabber.lanfabrik.de                                                 | 🇩🇪   |              |
 | ❌     | ~~jabber.lena.im~~                                                  | ❓   |              |
 | 🟢     | jabber.limetalk.com                                                 | 🇨🇿   | 🔒           |
 | ❌     | ~~jabber.lqdn.fr~~                                                  | ❓   |              |
+| 🟢     | jabber.ly                                                           | 🇸🇪   | ✅           |
 | 🟢     | jabber.markoviclan.info                                             | 🇦🇹   | 🔒           |
 | ❌     | ~~jabber.markushupfauer.de~~                                        | ❓   |              |
 | 🟢     | jabber.marmarek.net                                                 | 🇫🇷   | ✅           |
@@ -1182,6 +1196,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~jabber.no-sense.net~~                                             | ❓   |              |
 | 🟢     | jabber.node6.org                                                    | 🇩🇪   | ✅           |
 | 🟢     | jabber.nr18.space                                                   | 🇩🇪   | 🔒           |
+| 🟢     | jabber.nu                                                           | 🇺🇸   | ✅           |
 | 🟢     | jabber.obspm.fr                                                     | 🇫🇷   | ✅           |
 | 🟢     | jabber.octothorn.com                                                | 🇦🇺   | ✅           |
 | ❌     | ~~jabber.one.com~~                                                  | ❓   |              |
@@ -1215,6 +1230,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~jabber.ruhr-uni-bochum.de~~                                       | ❓   |              |
 | 🟢     | jabber.runout.at                                                    | 🇦🇹   | 🔒           |
 | 🔴     | jabber.rwth-aachen.de                                               | 🇩🇪   |              |
+| 🟢     | jabber.sa                                                           | 🇸🇪   | ✅           |
 | 🟡     | jabber.sbs-braungardt.de                                            | 🇩🇪   |              |
 | 🟢     | jabber.schnied.net                                                  | 🇩🇪   | 🔒           |
 | 🟢     | jabber.schrolli.com                                                 | 🇩🇪   | 🔒           |
@@ -1290,6 +1306,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~jabbi.pl~~                                                        | ❓   |              |
 | 🟢     | jabbim.club                                                         | 🇨🇿   | ✅           |
 | 🟢     | jabbim.com                                                          | 🇨🇿   | ✅           |
+| 🟢     | jabbim.cz                                                           | 🇨🇿   | ✅           |
 | 🟢     | jabbim.hu                                                           | 🇭🇺   | 🔒           |
 | ❌     | ~~jabbim.org~~                                                      | ❓   |              |
 | 🟢     | jabbim.pl                                                           | 🇨🇿   | ✅           |
@@ -1650,6 +1667,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | niebegeg.net                                                        | 🇩🇪   |              |
 | ❌     | ~~niel.site~~                                                       | ❓   |              |
 | 🟢     | niemands.space                                                      | 🇵🇱   | ✅           |
+| 🟢     | nigg.ir                                                             | 🇩🇪   | ✅           |
 | 🟢     | nikel.me                                                            | 🇫🇷   | 🔒           |
 | 🔴     | nils-zajac.de                                                       | 🇩🇪   |              |
 | 🟢     | ninetailed.net                                                      | 🇬🇧   | 🔒           |
@@ -1682,6 +1700,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | nubecita.biz                                                        | 🇲🇽   |              |
 | 🔴     | nubecula.org                                                        | 🇩🇪   |              |
 | ⏳     | nuegia.net                                                          | 🇺🇸   |              |
+| 🟢     | nulled.im                                                           | 🇩🇪   | ✅           |
 | 🔴     | nullmatrix.net                                                      | 🇩🇪   |              |
 | 🟢     | nullspace.fr                                                        | 🇫🇷   | 🔒           |
 | 🟢     | nuxian.ch                                                           | 🇫🇷   | 🔒           |
@@ -1974,6 +1993,8 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | setho.org                                                           | 🇩🇪   |              |
 | 🟢     | sew-eurodrive.de                                                    | 🇩🇪   | 🔒           |
 | 🔴     | shad0w.io                                                           | 🇩🇪   |              |
+| 🟢     | shad0w.la                                                           | 🇩🇪   | ✅           |
+| 🟢     | shad0w.ru                                                           | 🇩🇪   | ✅           |
 | ❌     | ~~shadow.pm~~                                                       | ❓   |              |
 | 🟢     | shadowice.org                                                       | 🇫🇮   | 🔒           |
 | 🔴     | shalture.org                                                        | 🇫🇷   |              |
@@ -2059,6 +2080,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | spot0.net                                                           | ❓   |              |
 | 🟢     | spt.aq                                                              | 🇺🇸   | ✅           |
 | 🟢     | sputnick.de                                                         | 🇩🇪   | ✅           |
+| 🟢     | sqli.io                                                             | 🇩🇪   | ✅           |
 | 🟢     | squeet.me                                                           | 🇩🇪   | 🔒           |
 | ❌     | ~~squidchat.me~~                                                    | ❓   |              |
 | 🟢     | ssji.net                                                            | 🇫🇷   | 🔒           |
@@ -2165,6 +2187,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | tityos.eu                                                           | 🇩🇪   | 🔒           |
 | 🔴     | tlercher.de                                                         | 🇩🇪   |              |
 | 🔴     | tnbd.xyz                                                            | 🇨🇦   |              |
+| 🟢     | toad.im                                                             | 🇩🇪   | ✅           |
 | 🟢     | toastal.in.th                                                       | 🇹🇭   | ✅           |
 | 🟢     | tobiaswiese.com                                                     | 🇩🇪   | 🔒           |
 | ❌     | ~~tod.io~~                                                          | ❓   |              |
@@ -2202,6 +2225,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | tvikks-cloud.ru                                                     | 🇷🇺   |              |
 | 🔴     | twattle.net                                                         | 🇩🇪   |              |
 | 🟢     | txtng.eu                                                            | 🇩🇪   | 🔒           |
+| 🟢     | ubuntu-jabber.de                                                    | 🇩🇪   | ✅           |
 | 🟢     | ubuntu-jabber.net                                                   | 🇩🇪   | ✅           |
 | 🔴     | uc.connected.fi                                                     | 🇫🇮   |              |
 | 🟢     | uc.pbx.speakup-telecom.com                                          | 🇳🇱   | 🔒           |
@@ -2219,6 +2243,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | unboiled.info                                                       | 🇫🇷   | 🔒           |
 | 🟢     | undeadcavity.com                                                    | 🇺🇸   | ✅           |
 | 🔴     | under.net.pl                                                        | 🇵🇱   |              |
+| 🟢     | unionium.org                                                        | 🇩🇪   | 🔒           |
 | ❌     | ~~unionsale.info~~                                                  | ❓   |              |
 | 🟢     | uniqsys.eu                                                          | 🇩🇪   | 🔒           |
 | 🟢     | unison.at                                                           | 🇩🇪   | 🔒           |
@@ -2338,6 +2363,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | x4space.com                                                         | 🇩🇪   |              |
 | ❌     | ~~x8ro.cc~~                                                         | ❓   |              |
 | 🟢     | xabber.com                                                          | 🇬🇧   | ✅           |
+| 🟢     | xabber.de                                                           | 🇩🇪   | ✅           |
 | 🟢     | xabber.org                                                          | 🇬🇧   | 🔒           |
 | 🟢     | xabber.ru                                                           | 🇬🇧   | 🔒           |
 | 🟢     | xapek.org                                                           | 🇩🇪   | 🔒           |
@@ -2347,6 +2373,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🔴     | xgenplus.com                                                        | 🇮🇳   |              |
 | ❌     | ~~xhec.one~~                                                        | ❓   |              |
 | 🔴     | xiaoyu.net                                                          | 🇯🇵   |              |
+| 🟢     | xjabber.org                                                         | 🇺🇦   | 🔒           |
 | 🔴     | xkst.de                                                             | 🇩🇪   |              |
 | 🔴     | xm88.me                                                             | 🇨🇦   |              |
 | 🟡     | xmakina.org                                                         | 🇺🇸   |              |
@@ -2369,6 +2396,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~xmpp.automat.one~~                                                | ❓   |              |
 | 🔴     | xmpp.automat.run                                                    | 🇩🇪   |              |
 | 🔴     | xmpp.azurs.fr                                                       | ❓   |              |
+| 🟢     | xmpp.bj                                                             | 🇸🇪   | ✅           |
 | 🟢     | xmpp.bm79.de                                                        | 🇩🇪   | ✅           |
 | 🔴     | xmpp.brax.live                                                      | 🇺🇸   |              |
 | 🟢     | xmpp.breezeproduction.se                                            | 🇮🇪   | ✅           |
@@ -2394,6 +2422,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | 🟢     | xmpp.dipulse.it                                                     | 🇩🇪   | ✅           |
 | 🟡     | xmpp.dismail.de                                                     | 🇩🇪   |              |
 | 🔴     | xmpp.dizerens.net                                                   | 🇨🇭   |              |
+| 🟢     | xmpp.dj                                                             | 🇸🇪   | ✅           |
 | 🔴     | xmpp.dk                                                             | 🇩🇪   |              |
 | 🟢     | xmpp.dnevnik.ru                                                     | 🇷🇺   | 🔒           |
 | ❌     | ~~xmpp.donjuan.lecturify.net~~                                      | ❓   |              |
@@ -2433,6 +2462,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~xmpp.international~~                                              | ❓   |              |
 | 🟢     | xmpp.is                                                             | 🇺🇸   | ✅           |
 | 🟢     | xmpp.ison.ws                                                        | 🇩🇪   | 🔒           |
+| 🟢     | xmpp.it                                                             | 🇸🇪   | ✅           |
 | ❌     | ~~xmpp.jabber.ovh~~                                                 | ❓   |              |
 | 🟢     | xmpp.jabbernaut.de                                                  | 🇩🇪   | 🔒           |
 | 🟡     | xmpp.jabberworld.info                                               | 🇳🇱   |              |
@@ -2441,6 +2471,7 @@ Status: 🟢 clients can connect · 🟡 federation only (S2S) · 🔴 offline �
 | ❌     | ~~xmpp.kaiseapp.in~~                                                | ❓   |              |
 | ❌     | ~~xmpp.kemonine.info~~                                              | ❓   |              |
 | 🔴     | xmpp.kwoh.de                                                        | 🇩🇪   |              |
+| 🟢     | xmpp.la                                                             | 🇳🇱   | ✅           |
 | ❌     | ~~xmpp.labrilliantglobal.com~~                                      | ❓   |              |
 | ❌     | ~~xmpp.libretank.org~~                                              | ❓   |              |
 | 🔴     | xmpp.linksyssmartwifi.com                                           | 🇺🇸   |              |

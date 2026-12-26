@@ -4,7 +4,10 @@
 076.moe
 07f.de
 0day.best
+0day.im
+0day.la
 0nj4bs3c.at
+0nl1ne.at
 0nl1ne.cc
 0x0.st
 0x4a42.net
@@ -102,6 +105,7 @@ animalnet.de
 annih.de
 anon.jabberfr.org
 anoncloud.link
+anonym.im
 anonymitaet-im-inter.net
 anoxinon.me
 anrc.mooo.com
@@ -220,6 +224,8 @@ booq.org
 borked.science
 boudoir.name
 braves.com
+breach.im
+breached.im
 breakvolt.com
 brie.tech
 brunofontes.net
@@ -236,6 +242,8 @@ bytewerk.org
 c-schmidt.eu
 c0nnect.de
 c3.whatsapp.net
+c99x.cc
+c99x.io
 ca.libraryh3lp.com
 caliban.org
 camelia.dev
@@ -591,6 +599,7 @@ duck.cafe
 dulo.rocks
 duochat.eu
 durare.org
+dw.live
 dwservice.net
 dylex.net
 dysfin.is
@@ -996,6 +1005,7 @@ jab.unoamolti.net
 jab01.workhost.de
 jabb.im
 jabb.li
+jabb.uk
 jabb3r.de
 jabb3r.org
 jabbe.ru
@@ -1079,6 +1089,7 @@ jabber.fu-berlin.de
 jabber.gathered-geeks.org
 jabber.gda.pl
 jabber.gfz-potsdam.de
+jabber.gg
 jabber.gnupg.org
 jabber.gridcorner.net
 jabber.grosbein.net
@@ -1096,6 +1107,7 @@ jabber.im
 jabber.in-berlin.de
 jabber.int.uplex.de
 jabber.ipredator.se
+jabber.ir
 jabber.itm.osaka
 jabber.jfengels.de
 jabber.justchat.de
@@ -1105,10 +1117,12 @@ jabber.kjsl.com
 jabber.klar.de
 jabber.klemmbroetchen.de
 jabber.l.autistici.org
+jabber.la
 jabber.lanfabrik.de
 jabber.lena.im
 jabber.limetalk.com
 jabber.lqdn.fr
+jabber.ly
 jabber.markoviclan.info
 jabber.markushupfauer.de
 jabber.marmarek.net
@@ -1137,6 +1151,7 @@ jabber.no
 jabber.no-sense.net
 jabber.node6.org
 jabber.nr18.space
+jabber.nu
 jabber.obspm.fr
 jabber.octothorn.com
 jabber.one.com
@@ -1170,6 +1185,7 @@ jabber.ru
 jabber.ruhr-uni-bochum.de
 jabber.runout.at
 jabber.rwth-aachen.de
+jabber.sa
 jabber.sbs-braungardt.de
 jabber.schnied.net
 jabber.schrolli.com
@@ -1245,6 +1261,7 @@ jabberzac.org
 jabbi.pl
 jabbim.club
 jabbim.com
+jabbim.cz
 jabbim.hu
 jabbim.org
 jabbim.pl
@@ -1605,6 +1622,7 @@ nicolosus.chat
 niebegeg.net
 niel.site
 niemands.space
+nigg.ir
 nikel.me
 nils-zajac.de
 ninetailed.net
@@ -1637,6 +1655,7 @@ nuage.me
 nubecita.biz
 nubecula.org
 nuegia.net
+nulled.im
 nullmatrix.net
 nullspace.fr
 nuxian.ch
@@ -1929,6 +1948,8 @@ servisfarm.com
 setho.org
 sew-eurodrive.de
 shad0w.io
+shad0w.la
+shad0w.ru
 shadow.pm
 shadowice.org
 shalture.org
@@ -2014,6 +2035,7 @@ spindle.queued.net
 spot0.net
 spt.aq
 sputnick.de
+sqli.io
 squeet.me
 squidchat.me
 ssji.net
@@ -2120,6 +2142,7 @@ tiny-server.com
 tityos.eu
 tlercher.de
 tnbd.xyz
+toad.im
 toastal.in.th
 tobiaswiese.com
 tod.io
@@ -2157,6 +2180,7 @@ tuxli.ch
 tvikks-cloud.ru
 twattle.net
 txtng.eu
+ubuntu-jabber.de
 ubuntu-jabber.net
 uc.connected.fi
 uc.pbx.speakup-telecom.com
@@ -2174,6 +2198,7 @@ umweltschutz.team
 unboiled.info
 undeadcavity.com
 under.net.pl
+unionium.org
 unionsale.info
 uniqsys.eu
 unison.at
@@ -2293,6 +2318,7 @@ x0z.de
 x4space.com
 x8ro.cc
 xabber.com
+xabber.de
 xabber.org
 xabber.ru
 xapek.org
@@ -2302,6 +2328,7 @@ xenoworld.de
 xgenplus.com
 xhec.one
 xiaoyu.net
+xjabber.org
 xkst.de
 xm88.me
 xmakina.org
@@ -2324,6 +2351,7 @@ xmpp.apan.org
 xmpp.automat.one
 xmpp.automat.run
 xmpp.azurs.fr
+xmpp.bj
 xmpp.bm79.de
 xmpp.brax.live
 xmpp.breezeproduction.se
@@ -2349,6 +2377,7 @@ xmpp.de
 xmpp.dipulse.it
 xmpp.dismail.de
 xmpp.dizerens.net
+xmpp.dj
 xmpp.dk
 xmpp.dnevnik.ru
 xmpp.donjuan.lecturify.net
@@ -2388,6 +2417,7 @@ xmpp.in.ua
 xmpp.international
 xmpp.is
 xmpp.ison.ws
+xmpp.it
 xmpp.jabber.ovh
 xmpp.jabbernaut.de
 xmpp.jabberworld.info
@@ -2396,6 +2426,7 @@ xmpp.jp
 xmpp.kaiseapp.in
 xmpp.kemonine.info
 xmpp.kwoh.de
+xmpp.la
 xmpp.labrilliantglobal.com
 xmpp.libretank.org
 xmpp.linksyssmartwifi.com

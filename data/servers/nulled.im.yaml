@@ -1,0 +1,19 @@
+# xmppDB server record; fields are described in data/README.md
+domain: nulled.im
+flag: 🇩🇪
+country: Germany
+alliance: 14
+ip: '172.104.229.113'
+asn: AS63949 Akamai Connected Cloud
+isp: Akamai Technologies
+org: Linode
+ptr: '172-104-229-113.ip.linodeusercontent.com'
+srv_client: nulled.im:5222
+srv_server: nulled.im:5269
+c2s: true
+s2s: true
+starttls: true
+registration: true
+sasl: [PLAIN, SCRAM-SHA-1, SCRAM-SHA-1-PLUS, X-OAUTH2]
+sources: [xmppbl]
+last_checked: '2026-12-26'

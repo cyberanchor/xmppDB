@@ -181,6 +181,60 @@
   ]
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "0day.im",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "0day.im:5222",
+  "srv_server": "0day.im:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "0day.la",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "0day.la:5222",
+  "srv_server": "0day.la:5269",
+  "starttls": true
+ },
+ {
   "dead": true,
   "domain": "0nj4bs3c.at",
   "errors": [
@@ -190,6 +244,37 @@
   "sources": [
    "list"
   ]
+ },
+ {
+  "alliance": 14,
+  "asn": "AS216416 Evolus IT Solutions GmbH",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "0nl1ne.at",
+  "errors": [
+   "s2s:stream-error: undefined-condition"
+  ],
+  "flag": "🇩🇪",
+  "ip": "157.173.27.144",
+  "isp": "Evolus IT Solutions GmbH",
+  "last_checked": "2026-12-26",
+  "org": "Evolus Fibre",
+  "ptr": "customer.evolusfibre.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "SCRAM-SHA-256",
+   "SCRAM-SHA-256-PLUS"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "0nl1ne.at:5222",
+  "srv_server": "0nl1ne.at:5269",
+  "starttls": true
  },
  {
   "dead": true,
@@ -2359,6 +2444,41 @@
   "sources": [
    "list"
   ]
+ },
+ {
+  "alliance": 14,
+  "asn": "AS24940 Hetzner Online GmbH",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "anonym.im",
+  "errors": [
+   "s2s:stream-error: invalid-from"
+  ],
+  "flag": "🇩🇪",
+  "ip": "5.75.173.170",
+  "isp": "Hetzner Online GmbH",
+  "last_checked": "2026-12-26",
+  "org": "Hetzner",
+  "ptr": "everybody.im",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "DIGEST-MD5",
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "SCRAM-SHA-256",
+   "SCRAM-SHA-256-PLUS",
+   "SCRAM-SHA-512",
+   "SCRAM-SHA-512-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "anonym.im:5222",
+  "srv_server": "anonym.im:5269",
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -5074,6 +5194,60 @@
   "srv_server": "abrav-cxpe-01.braves.com:5269"
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "breach.im",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "breach.im:5222",
+  "srv_server": "breach.im:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "breached.im",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "breached.im:5222",
+  "srv_server": "breached.im:5269",
+  "starttls": true
+ },
+ {
   "alliance": 5,
   "asn": "AS36352 HostPapa",
   "c2s": false,
@@ -5444,6 +5618,60 @@
   "sources": [
    "list"
   ]
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "c99x.cc",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "c99x.cc:5222",
+  "srv_server": "c99x.cc:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "c99x.io",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "c99x.io:5222",
+  "srv_server": "c99x.io:5269",
+  "starttls": true
  },
  {
   "alliance": 5,
@@ -13472,6 +13700,30 @@
   ],
   "srv_client": "durare.org:443",
   "srv_server": "durare.org:5269"
+ },
+ {
+  "alliance": 9,
+  "asn": "AS203557 SIA RixHost",
+  "c2s": true,
+  "country": "The Netherlands",
+  "domain": "dw.live",
+  "flag": "🇳🇱",
+  "ip": "109.248.150.21",
+  "isp": "SIA RixHost",
+  "last_checked": "2026-12-26",
+  "org": "Dataclub S.A",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -22602,6 +22854,30 @@
   "starttls": true
  },
  {
+  "alliance": 9,
+  "asn": "AS203557 SIA RixHost",
+  "c2s": true,
+  "country": "The Netherlands",
+  "domain": "jabb.uk",
+  "flag": "🇳🇱",
+  "ip": "109.248.150.21",
+  "isp": "SIA RixHost",
+  "last_checked": "2026-12-26",
+  "org": "Dataclub S.A",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "starttls": true
+ },
+ {
   "alliance": 14,
   "asn": "AS24940 Hetzner Online GmbH",
   "c2s": true,
@@ -24708,6 +24984,33 @@
  },
  {
   "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "jabber.gg",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabber.gg:5222",
+  "srv_server": "jabber.gg:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
   "asn": "AS24940 Hetzner Online GmbH",
   "c2s": true,
   "country": "Germany",
@@ -25167,6 +25470,33 @@
   ]
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "jabber.ir",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabber.ir:5222",
+  "srv_server": "jabber.ir:5269",
+  "starttls": true
+ },
+ {
   "asn": "AS31898 Oracle Corporation",
   "c2s": true,
   "country": "Japan",
@@ -25372,6 +25702,33 @@
  },
  {
   "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "jabber.la",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabber.la:5222",
+  "srv_server": "jabber.la:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
   "asn": "AS197540 netcup GmbH",
   "c2s": false,
   "country": "Germany",
@@ -25434,6 +25791,33 @@
   "sources": [
    "list"
   ]
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "jabber.ly",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabber.ly:5222",
+  "srv_server": "jabber.ly:5269",
+  "starttls": true
  },
  {
   "asn": "AS57169 EDIS GmbH",
@@ -26087,6 +26471,36 @@
   "sources": [
    "list"
   ],
+  "starttls": true
+ },
+ {
+  "alliance": 5,
+  "asn": "AS8560 IONOS SE",
+  "c2s": true,
+  "country": "United States",
+  "domain": "jabber.nu",
+  "errors": [
+   "s2s:stream-error: undefined-condition"
+  ],
+  "flag": "🇺🇸",
+  "ip": "67.217.240.178",
+  "isp": "IONOS SE",
+  "last_checked": "2026-12-26",
+  "org": "IONOS Inc",
+  "ptr": "xmpp.party",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "OAUTHBEARER",
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "xmpp.party:5222",
+  "srv_server": "xmpp.party:5269",
   "starttls": true
  },
  {
@@ -26843,6 +27257,33 @@
   ],
   "srv_client": "jabber.rwth-aachen.de:5222",
   "srv_server": "jabber.rwth-aachen.de:5269"
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "jabber.sa",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabber.sa:5222",
+  "srv_server": "jabber.sa:5269",
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -28726,6 +29167,29 @@
   "sources": [
    "list",
    "xmpp-providers"
+  ],
+  "srv_client": "lb.jabb.im:5222",
+  "srv_server": "lb.jabb.im:5269",
+  "starttls": true
+ },
+ {
+  "asn": "AS39392 SH.cz s.r.o.",
+  "c2s": true,
+  "country": "Czechia",
+  "domain": "jabbim.cz",
+  "flag": "🇨🇿",
+  "ip": "95.168.217.72",
+  "isp": "SuperNetwork s.r.o.",
+  "last_checked": "2026-12-26",
+  "org": "BackupLife s.r.o",
+  "ptr": "unn-95-168-217-72.superhosting.cz",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN"
+  ],
+  "sources": [
+   "xmppbl"
   ],
   "srv_client": "lb.jabb.im:5222",
   "srv_server": "lb.jabb.im:5269",
@@ -36863,6 +37327,33 @@
   "starttls": true
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "nigg.ir",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "nigg.ir:5222",
+  "srv_server": "nigg.ir:5269",
+  "starttls": true
+ },
+ {
   "alliance": 9,
   "asn": "AS12876 Scaleway SAS",
   "c2s": true,
@@ -37581,6 +38072,33 @@
   ],
   "srv_client": "xmpp.nuegia.net:5222",
   "srv_server": "xmpp.nuegia.net:5269"
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "nulled.im",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "nulled.im:5222",
+  "srv_server": "nulled.im:5269",
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -44393,6 +44911,60 @@
   "srv_server": "shad0w.io:5269"
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "shad0w.la",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "shad0w.la:5222",
+  "srv_server": "shad0w.la:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "shad0w.ru",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "shad0w.ru:5222",
+  "srv_server": "shad0w.ru:5269",
+  "starttls": true
+ },
+ {
   "dead": true,
   "domain": "shadow.pm",
   "errors": [
@@ -46090,6 +46662,33 @@
   "sources": [
    "list"
   ],
+  "starttls": true
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "sqli.io",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "sqli.io:5222",
+  "srv_server": "sqli.io:5269",
   "starttls": true
  },
  {
@@ -48626,6 +49225,33 @@
   ]
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "toad.im",
+  "flag": "🇩🇪",
+  "ip": "172.104.229.113",
+  "isp": "Akamai Technologies",
+  "last_checked": "2026-12-26",
+  "org": "Linode",
+  "ptr": "172-104-229-113.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "toad.im:5222",
+  "srv_server": "toad.im:5269",
+  "starttls": true
+ },
+ {
   "asn": "AS131090 National Telecom Public Company Limited",
   "c2s": true,
   "country": "Thailand",
@@ -49509,6 +50135,35 @@
   "asn": "AS24940 Hetzner Online GmbH",
   "c2s": true,
   "country": "Germany",
+  "domain": "ubuntu-jabber.de",
+  "errors": [
+   "s2s:stream-error: invalid-from"
+  ],
+  "flag": "🇩🇪",
+  "ip": "23.88.8.69",
+  "isp": "Hetzner Online GmbH",
+  "last_checked": "2026-12-26",
+  "org": "Hetzner Online GmbH",
+  "ptr": "jabberd.draugr.de",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabberd.draugr.de:5222",
+  "srv_server": "jabberd.draugr.de:5269",
+  "starttls": true
+ },
+ {
+  "alliance": 14,
+  "asn": "AS24940 Hetzner Online GmbH",
+  "c2s": true,
+  "country": "Germany",
   "domain": "ubuntu-jabber.net",
   "flag": "🇩🇪",
   "ip": "23.88.8.69",
@@ -49882,6 +50537,35 @@
   ],
   "srv_client": "under.net.pl:5222",
   "srv_server": "under.net.pl:5269"
+ },
+ {
+  "alliance": 14,
+  "asn": "AS207957 SERV.HOST GROUP LTD",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "unionium.org",
+  "errors": [
+   "s2s:stream-error: undefined-condition"
+  ],
+  "flag": "🇩🇪",
+  "ip": "185.170.154.27",
+  "isp": "SERV.HOST GROUP LTD",
+  "last_checked": "2026-12-26",
+  "org": "SERV.HOST GROUP LTD",
+  "registration": false,
+  "s2s": true,
+  "sasl": [
+   "OAUTHBEARER",
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "unionium.org:5222",
+  "srv_server": "unionium.org:5269",
+  "starttls": true
  },
  {
   "dead": true,
@@ -52551,6 +53235,35 @@
   "starttls": true
  },
  {
+  "alliance": 14,
+  "asn": "AS24940 Hetzner Online GmbH",
+  "c2s": true,
+  "country": "Germany",
+  "domain": "xabber.de",
+  "errors": [
+   "s2s:stream-error: invalid-from"
+  ],
+  "flag": "🇩🇪",
+  "ip": "23.88.8.69",
+  "isp": "Hetzner Online GmbH",
+  "last_checked": "2026-12-26",
+  "org": "Hetzner Online GmbH",
+  "ptr": "jabberd.draugr.de",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "jabberd.draugr.de:5222",
+  "srv_server": "jabberd.draugr.de:5269",
+  "starttls": true
+ },
+ {
   "alliance": 5,
   "asn": "AS63949 Akamai Connected Cloud",
   "c2s": true,
@@ -52756,6 +53469,30 @@
   ],
   "srv_client": "xmpp.xiaoyu.net:5222",
   "srv_server": "xmpp.xiaoyu.net:5269"
+ },
+ {
+  "asn": "AS50297 Infium, UAB",
+  "c2s": true,
+  "country": "Ukraine",
+  "domain": "xjabber.org",
+  "flag": "🇺🇦",
+  "ip": "46.148.26.25",
+  "isp": "Infium, UAB",
+  "last_checked": "2026-12-26",
+  "org": "Infium, UAB",
+  "ptr": "xjabber.vps",
+  "registration": false,
+  "s2s": true,
+  "sasl": [
+   "CRAM-MD5",
+   "DIGEST-MD5",
+   "PLAIN",
+   "SCRAM-SHA-1"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -53247,6 +53984,33 @@
   ],
   "srv_client": "xmpp.azurs.fr:5222",
   "srv_server": "xmpp.azurs.fr:5269"
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "xmpp.bj",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "xmpp.bj:5222",
+  "srv_server": "xmpp.bj:5269",
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -53820,6 +54584,33 @@
   ],
   "srv_client": "xmpp.dizerens.net:5222",
   "srv_server": "xmpp.dizerens.net:5269"
+ },
+ {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "xmpp.dj",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "xmpp.dj:5222",
+  "srv_server": "xmpp.dj:5269",
+  "starttls": true
  },
  {
   "alliance": 14,
@@ -54758,6 +55549,33 @@
   "starttls": true
  },
  {
+  "alliance": 14,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "Sweden",
+  "domain": "xmpp.it",
+  "flag": "🇸🇪",
+  "ip": "172.232.154.166",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-232-154-166.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "xmpp.it:5222",
+  "srv_server": "xmpp.it:5269",
+  "starttls": true
+ },
+ {
   "dead": true,
   "domain": "xmpp.jabber.ovh",
   "errors": [
@@ -54950,6 +55768,33 @@
   "sources": [
    "list"
   ]
+ },
+ {
+  "alliance": 9,
+  "asn": "AS63949 Akamai Connected Cloud",
+  "c2s": true,
+  "country": "The Netherlands",
+  "domain": "xmpp.la",
+  "flag": "🇳🇱",
+  "ip": "172.233.45.110",
+  "isp": "Akamai Technologies, Inc.",
+  "last_checked": "2026-12-26",
+  "org": "Akamai Technologies, Inc.",
+  "ptr": "172-233-45-110.ip.linodeusercontent.com",
+  "registration": true,
+  "s2s": true,
+  "sasl": [
+   "PLAIN",
+   "SCRAM-SHA-1",
+   "SCRAM-SHA-1-PLUS",
+   "X-OAUTH2"
+  ],
+  "sources": [
+   "xmppbl"
+  ],
+  "srv_client": "xmpp.su:5222",
+  "srv_server": "xmpp.su:5269",
+  "starttls": true
  },
  {
   "dead": true,

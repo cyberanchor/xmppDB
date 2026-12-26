@@ -1,0 +1,21 @@
+# xmppDB server record; fields are described in data/README.md
+domain: '0nl1ne.at'
+flag: 🇩🇪
+country: Germany
+alliance: 14
+ip: '157.173.27.144'
+asn: AS216416 Evolus IT Solutions GmbH
+isp: Evolus IT Solutions GmbH
+org: Evolus Fibre
+ptr: customer.evolusfibre.com
+srv_client: '0nl1ne.at:5222'
+srv_server: '0nl1ne.at:5269'
+c2s: true
+s2s: true
+starttls: true
+registration: true
+sasl: [PLAIN, SCRAM-SHA-1, SCRAM-SHA-1-PLUS, SCRAM-SHA-256, SCRAM-SHA-256-PLUS]
+errors:
+- 's2s:stream-error: undefined-condition'
+sources: [xmppbl]
+last_checked: '2026-12-26'

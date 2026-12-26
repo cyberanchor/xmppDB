@@ -1,0 +1,16 @@
+# xmppDB server record; fields are described in data/README.md
+domain: xjabber.org
+flag: 🇺🇦
+country: Ukraine
+ip: '46.148.26.25'
+asn: AS50297 Infium, UAB
+isp: Infium, UAB
+org: Infium, UAB
+ptr: xjabber.vps
+c2s: true
+s2s: true
+starttls: true
+registration: false
+sasl: [CRAM-MD5, DIGEST-MD5, PLAIN, SCRAM-SHA-1]
+sources: [xmppbl]
+last_checked: '2026-12-26'
