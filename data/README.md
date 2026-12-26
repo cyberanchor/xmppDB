@@ -28,12 +28,18 @@ Only `domain` is required. Empty and unknown values are left out; `false` means 
 | `sasl` | `[PLAIN, SCRAM-SHA-1, SCRAM-SHA-1-PLUS]` | SASL mechanisms offered after STARTTLS |
 | `errors` | `['c2s:connect-timeout']` | What failed in the last check: `dns:`, `c2s:` or `s2s:` and the error. `ipv6-only, not checked` means the checking host has no IPv6 |
 | `provider` | | The server's entry in [XMPP Providers](https://providers.xmpp.net/) (below); only for listed servers |
-| `sources` | `[list, xmpp-providers]` | Where the domain came from: `list` the domain list this repository started with (2025), `xmpp-providers` the XMPP Providers list, `manual` added by hand |
+| `sources` | `[list, xmpp-providers]` | Where the domain came from: `list` the domain list this repository started with (2025), `xmpp-providers` the XMPP Providers list, `manual` added by hand, `xmppbl` the xmppbl.org list (below) |
 | `last_checked` | `'2026-11-01'` | Date of the last check |
 
 The status shown on the site and in the README follows from these fields: **online** (`c2s: true`), **federation
 only** (`s2s: true` without `c2s`), **offline** (checked, neither stream opened), **gone** (`dead: true`) and **not
 checked** (no stream result, for example an IPv6-only server).
+
+### Source `xmppbl`
+
+The domain was found in the [xmppbl.org](https://xmppbl.org/) list of domains recently reported as sending spam
+(pubsub node `spam_source_domains`). That listing is temporary and automatic, and mostly means open registration
+abused by bots, not a malicious operator.
 
 ### `provider`
 

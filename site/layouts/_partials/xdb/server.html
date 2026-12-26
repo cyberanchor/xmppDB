@@ -117,6 +117,6 @@
   </section>
   {{- end }}
 
-  <p class="xdb-sources">Sources: {{ range $i, $src := $r.sources }}{{ if $i }}, {{ end }}{{ index (dict "list" "the original list" "xmpp-providers" "XMPP Providers" "manual" "added by hand") $src | default $src }}{{ end }}{{ with $r.sources }}{{ else }}—{{ end }}</p>
+  <p class="xdb-sources">Sources: {{ range $i, $src := $r.sources }}{{ if $i }}, {{ end }}{{ index (dict "list" "the original list" "xmpp-providers" "XMPP Providers" "manual" "added by hand" "xmppbl" "the xmppbl.org spam source list") $src | default $src }}{{ end }}{{ with $r.sources }}{{ else }}—{{ end }}</p>
   <p class="xdb-back"><a href="{{ $home }}#servers">← all servers</a></p>
 </article>
